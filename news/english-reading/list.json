@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "key": "2026-12-03",
+      "title": "Why Does an AI Chip Need to Wake Up in 65 Milliseconds?",
+      "hasAudio": true
+    },
+    {
       "key": "2026-12-02",
       "title": "Why Did an AI Discovery Leave Quantum-Proof Encryption Intact?",
       "hasAudio": true
