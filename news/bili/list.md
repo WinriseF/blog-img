@@ -1,5 +1,14 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-11-30 11:01:15 CST
+> 更新时间：2026-12-04 05:54:15 CST
+
+---
+
+## 2026-12-04（共 2 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 285286947 | 黄仁勋夸过的阿里Qwen，海外按字扣美金，国内装进千问App直接用? | [▶](https://www.bilibili.com/video/BV1mbkrzXExm) |
+| 285286947 | OpenAI 正式向 ChatGPT Plus 及欧洲用户开放 Dots【AI 早报 2026-12-03】 | [▶](https://www.bilibili.com/video/BV14Sk6zJE5D) |
 
 ---
 
