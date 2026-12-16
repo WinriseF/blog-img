@@ -1,9 +1,17 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-12-16 09:40:56 CST
+> 更新时间：2026-12-16 20:55:40 CST
 
 ---
 
-## 2026-12-16（共 0 个视频）
+## 2026-12-16（共 5 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 285286947 | ChatGPT 本周全面合并 Chat 和 Work；DeepSeek 发布 V4.1-Flash-1214【AI 早报 2026-12-15】 | [▶](https://www.bilibili.com/video/BV1MuUPzYETq) |
+| 3706929260006322 | Antigravity 已更新修复后台磁盘写入过多问题【黑鸦AI晚报1215】 | [▶](https://www.bilibili.com/video/BV1DUUKzCE43) |
+| 3706929260006322 | 额度核弹落下！付费用户被炼化，本周全体ChatGPT与Codex共用额度，Voice生图均计入！ | [▶](https://www.bilibili.com/video/BV1GwUPzMEJs) |
+| 3493082576193678 | Gemini将发布三款新模型，包含音乐，决策与一款未知模型 ｜ 12月15日AI日报第610期 | [▶](https://www.bilibili.com/video/BV1SDUPzeEmd) |
+| 3537104715909319 | 恐狼“复活”了！但5只全是公的，没法自然繁衍 | [▶](https://www.bilibili.com/video/BV192UMzXEP3) |
 
 ---
 
