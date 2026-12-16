@@ -1,5 +1,22 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-12-14 22:07:39 CST
+> 更新时间：2026-12-16 09:40:56 CST
+
+---
+
+## 2026-12-16（共 0 个视频）
+
+---
+
+## 2026-12-15（共 6 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 285286947 | 突发：DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214 | [▶](https://www.bilibili.com/video/BV1fqCRzmE6u) |
+| 285286947 | Google Antigravity 被指高强度写盘，反复重写后台日志【AI 早报 2026-12-14】 | [▶](https://www.bilibili.com/video/BV1KBCQznECv) |
+| 3706929260006322 | DeepSeek 新版 Flash 疑似正在逐步上线…… | [▶](https://www.bilibili.com/video/BV17oCQzME2m) |
+| 3706929260006322 | 硬盘海啸！Google Antigravity 被曝疯狂刷盘，开发者眩晕瘫坐，SSD仿佛爆炸！ | [▶](https://www.bilibili.com/video/BV1TiCQzQEq7) |
+| 3493082576193678 | Deepseek发布V4.1-Flash-1214版本，更快更强，价格不变 ｜ 12月14日AI快讯 | [▶](https://www.bilibili.com/video/BV1z6CRz1Ex3) |
+| 3493082576193678 | Anthropic达里奥突然改口，称模型风险可控，仍然可以发布 ｜ 12月14日AI日报第609期 | [▶](https://www.bilibili.com/video/BV1ocCXzeEaC) |
 
 ---
 
