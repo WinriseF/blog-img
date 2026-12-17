@@ -1,9 +1,17 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-12-17 05:59:06 CST
+> 更新时间：2026-12-17 10:54:18 CST
 
 ---
 
-## 2026-12-17（共 0 个视频）
+## 2026-12-17（共 5 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 285286947 | ChatGPT dotmail 向 Plus 用户开放，现可通过 dotmail 向他人收发邮件【AI 早报 2026-12-16】 | [▶](https://www.bilibili.com/video/BV1c7U3z3Ezy) |
+| 3706929260006322 | 字节跳动发布 Seedance 2.6，预告 3.0 春节前后推出【黑鸦】 | [▶](https://www.bilibili.com/video/BV1Q9mmztEQi) |
+| 3706929260006322 | ChatGPT dotmail 向 Plus 用户开放【黑鸦 AI 早报】 | [▶](https://www.bilibili.com/video/BV1fnU3zMEDE) |
+| 3493082576193678 | AA评测Deepseek新模型，得分41引发争议 ｜ 12月16日AI日报第511期 | [▶](https://www.bilibili.com/video/BV11gmUz2Eh6) |
+| 3537104715909319 | 苍井空复出：二级 markets 亏钱，三级 markets 对冲？ | [▶](https://www.bilibili.com/video/BV1GvmUz8EFm) |
 
 ---
 
