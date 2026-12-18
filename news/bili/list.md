@@ -1,5 +1,15 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-12-18 05:34:07 CST
+> 更新时间：2026-12-19 07:12:19 CST
+
+---
+
+## 2026-12-19（共 3 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 3706929260006322 | SWARM IT！！在DSHGo里你甚至可以使用xqc同款蜂巢模式？！【B站AI创造公开赛】 | [▶](https://www.bilibili.com/video/BV1hkUezpE3d) |
+| 3706929260006322 | 核弹来袭！Gemini Helium 疑似现身 Vertex AI！马斯克排兵布阵：Grok 4.8、4.9、3.6T巨模排队将至！ | [▶](https://www.bilibili.com/video/BV1SCUezDEc9) |
+| 3706929260006322 | 神秘代号 kiro-alpha 曝光：OpenAI 被曝开测 Luna 新模型，有博主推测这就是下一款要发的。 | [▶](https://www.bilibili.com/video/BV1nvUhz8EL3) |
 
 ---
 
