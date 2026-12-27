@@ -1,5 +1,14 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-12-27 08:13:00 CST
+> 更新时间：2026-12-28 07:22:19 CST
+
+---
+
+## 2026-12-28（共 2 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 3706929260006322 | 迎战👊！Musk 宣称 Grok 4.8 赶超 Neon！自曝 SpaceXSI 多个模型测试得分：1.8T 候选 56.8 分排第 6，全场冷汗直流！ | [▶](https://www.bilibili.com/video/BV1m72jzZEj1) |
+| 3706929260006322 | 深夜引爆！DeepSeek 祭出 Harness 0.4.0-rc.1！ | [▶](https://www.bilibili.com/video/BV1fM2VzTEWc) |
 
 ---
 
