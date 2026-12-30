@@ -1,5 +1,15 @@
 # B 站 UP 内容精选列表
-> 更新时间：2026-12-30 05:39:51 CST
+> 更新时间：2026-12-31 06:43:09 CST
+
+---
+
+## 2026-12-31（共 3 个视频）
+
+| UP 主 | 视频 | 链接 |
+|-------|------|------|
+| 3706929260006322 | AI圈裂开！Qwen-Image-3.5杀疯了！100轮像素不崩；10张参考图统一光影；原生RGBA透明直出！ | [▶](https://www.bilibili.com/video/BV1p72yzaEEA) |
+| 3706929260006322 | AI圈大地震！黑客入侵，Google痛失Gemini 4部分代码，Alphabet首交SEC 8-K核弹报告！ | [▶](https://www.bilibili.com/video/BV1WD26zWEFj) |
+| 3493082576193678 | Deepseek推出harness新版本，近期已连续更新多个版本 ｜ 12月30日AI日报第625期 | [▶](https://www.bilibili.com/video/BV1hw2yzkEtV) |
 
 ---
 
