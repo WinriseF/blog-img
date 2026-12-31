@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "key": "2027-01-01",
+      "title": "Why Can Two Diamond Qubits Connect Without a Cavity to Trap Their Light?",
+      "hasAudio": true
+    },
+    {
       "key": "2026-12-31",
       "title": "Why Can a Patient Talk a Medical Chatbot Out of Safe Advice?",
       "hasAudio": true
