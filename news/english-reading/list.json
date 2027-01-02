@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "key": "2027-01-02",
+      "title": "Why Can an Internet Cable on the Seafloor Hear Whales and Earthquakes?",
+      "hasAudio": true
+    },
+    {
       "key": "2027-01-01",
       "title": "Why Can Two Diamond Qubits Connect Without a Cavity to Trap Their Light?",
       "hasAudio": true
